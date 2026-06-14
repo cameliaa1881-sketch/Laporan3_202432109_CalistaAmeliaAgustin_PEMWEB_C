@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Kalkulator Nilai</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="kalkulator.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Watermark -->
+    <div class="watermark">
+        Calista Amelia Agustin - 202432109
+    </div>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+
+        <div class="brand">
+            KALKULATOR NILAI SEMESTER
+        </div>
+
+        <ul class="nav-menu">
+
+            <li>
+                <a href="index.html">
+                    Tentang Saya
+                </a>
+            </li>
+
+            <li>
+                <a href="kalkulator.html" class="active">
+                    Kalkulator Nilai
+                </a>
+            </li>
+
+        </ul>
+
+    </nav>
+
+    <!-- Container -->
+    <div class="container">
+
+        <!-- Info Box -->
+        <div class="info-box">
+            ✓ Halaman siap. Masukkan nilai untuk memulai perhitungan.
+        </div>
+
+        <!-- Card Kalkulator -->
+        <div class="calculator-card">
+
+            <!-- Header -->
+            <div class="calculator-top">
+
+                <h3>
+                    Kalkulator Nilai Akhir
+                </h3>
+
+                <p>
+                    Masukkan nilai tiap komponen untuk menghitung nilai akhir dan grade.
+                </p>
+
+            </div>
+
+            <!-- Bobot -->
+            <div class="bobot">
+
+                <div class="bobot-item">
+                    <span>TUGAS</span>
+                    <h2>30%</h2>
+                </div>
+
+                <div class="bobot-item">
+                    <span>UTS</span>
+                    <h2>30%</h2>
+                </div>
+
+                <div class="bobot-item">
+                    <span>UAS</span>
+                    <h2>40%</h2>
+                </div>
+
+            </div>
+
+            <!-- Form -->
+            <div class="form-area">
+
+                <label for="tugas">
+                    Nilai Tugas
+                </label>
+
+                <input
+                    type="number"
+                    id="tugas"
+                    min="0"
+                    max="100"
+                    placeholder="Contoh: 85"
+                >
+
+                <label for="uts">
+                    Nilai UTS
+                </label>
+
+                <input
+                    type="number"
+                    id="uts"
+                    min="0"
+                    max="100"
+                    placeholder="Contoh: 78"
+                >
+
+                <label for="uas">
+                    Nilai UAS
+                </label>
+
+                <input
+                    type="number"
+                    id="uas"
+                    min="0"
+                    max="100"
+                    placeholder="Contoh: 80"
+                >
+
+                <button id="btnHitung">
+                    Hitung
+                </button>
+
+                <!-- Error -->
+                <div id="errorBox" class="error-box"></div>
+
+                <!-- Hasil -->
+                <div id="hasilBox" class="hasil-box">
+
+                    <h3 id="nilaiAkhir"></h3>
+
+                    <div id="gradeBox"></div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="kalkulator.js"></script>
+
+</body>
+</html>

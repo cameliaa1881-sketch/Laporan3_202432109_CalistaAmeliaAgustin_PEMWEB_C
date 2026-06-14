@@ -1,0 +1,128 @@
+:root{
+    --primary:#159a95;
+    --primary-dark:#0d2d63;
+    --background:#eef2f5;
+    --white:#ffffff;
+    --text:#333333;
+    --border:#e5e7eb;
+    --shadow:0 2px 8px rgba(0,0,0,0.08);
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#edf1f5;
+    color:var(--text);
+}
+
+/* WATERMARK */
+.watermark{
+    position:fixed;
+    bottom:10px;
+    right:10px;
+    opacity:0.15;
+    font-size:12px;
+    pointer-events:none;
+    z-index:999;
+}
+
+/* NAVBAR */
+.navbar{
+    background:#0f9c97;
+    height:45px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    gap:180px;
+
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+.brand{
+    color:#d7ffff;
+    font-size:11px;
+    font-weight:600;
+}
+
+.nav-menu{
+    display:flex;
+    list-style:none;
+    gap:25px;
+}
+
+.nav-menu a{
+    text-decoration:none;
+    color:#9fd6d3;
+    font-size:11px;
+    font-weight:500;
+}
+
+.nav-menu a:hover{
+    color:#1f2937;
+}
+
+.nav-menu a.active{
+    color:#1f2937;
+    background:none;
+    font-weight:700;
+}
+
+/* CONTAINER */
+.container{
+    width:630px;
+    margin:35px auto;
+}
+
+/* CARD UMUM */
+.card{
+    background:white;
+    border-radius:8px;
+    padding:18px;
+    margin-bottom:15px;
+    box-shadow:var(--shadow);
+}
+
+.card h4{
+    font-size:12px;
+    color:#7b8794;
+    margin-bottom:15px;
+    letter-spacing:0.5px;
+}
+
+/* BUTTON & INPUT TRANSITION */
+button,
+input{
+    transition:0.3s ease;
+}
+
+/* MOBILE */
+@media(max-width:500px){
+
+    .navbar{
+        flex-direction:column;
+        gap:10px;
+    }
+
+    .nav-menu{
+        gap:10px;
+    }
+
+    .nav-menu a.active{
+    color:#1f2937;
+    font-weight:700;
+    }
+
+    .container{
+        width:95%;
+    }
+
+}
